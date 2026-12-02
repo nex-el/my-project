@@ -1,0 +1,37 @@
+192.168.8.41
+qm set 410 --net0 virtio=BC:24:11:E6:E7:41
+192.168.8.42
+qm set 420 --net0 virtio=BC:24:11:E6:E6:42
+192.168.8.43
+qm set 430 --net0 virtio=BC:24:11:E6:E5:43
+192.168.8.44
+qm set 440 --net0 virtio=BC:24:11:E6:D4:44
+192.168.8.45
+qm set 450 --net0 virtio=BC:24:11:E6:B3:45
+192.168.8.46
+qm set 460 --net0 virtio=BC:24:11:6F:70:46
+192.168.8.47
+qm set 470 --net0 virtio=BC:24:11:51:AA:47
+192.168.8.48
+qm set 480 --net0 virtio=BC:24:11:6A:C2:48
+192.168.8.49
+qm set 490 --net0 virtio=BC:24:11:2E:FA:49
+192.168.8.51
+qm set 510 --net0 virtio=BC:24:11:59:D5:51
+192.168.8.52
+qm set 520 --net0 virtio=BC:24:11:4D:FF:52
+192.168.8.53
+qm set 530 --net0 virtio=BC:24:11:CF:25:53
+192.168.8.54
+qm set 540 --net0 virtio=BC:24:11:8F:C6:54
+192.168.8.55
+qm set 550 --net0 virtio=BC:24:11:E6:E7:55
+192.168.8.56
+qm set 560 --net0 virtio=BC:24:11:E6:E6:56
+192.168.8.57
+qm set 570 --net0 virtio=BC:24:11:E6:E5:57
+192.168.8.58
+qm set 580 --net0 virtio=BC:24:11:E6:E4:58
+192.168.8.59
+qm set 590 --net0 virtio=BC:24:11:E6:E3:59
+
